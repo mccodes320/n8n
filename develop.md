@@ -44,5 +44,39 @@ To address all issues, run: npm audit fix	建議執行此指令，它會嘗試�
 Run npm audit for details.	執行此指令可以查看每個漏洞的詳細資訊、受影響的套件以及解決方案。
 
 
+<img width="1099" height="1033" alt="image" src="https://github.com/user-attachments/assets/5b587c8d-599e-4240-975e-a13dce862290" />
+
+<img width="552" height="354" alt="image" src="https://github.com/user-attachments/assets/8f7f28d3-10db-4fa9-993c-5c862b81d497" />
+
+
+
+
+
+
+在 Google Cloud 建立專案
+
+    找到左上方的**「選取專案」→「新增專案」**，為自己的專案取個名字。
+
+設定專案的 API
+
+    選取剛剛建置的專案，選擇左側的導覽選單上的**「API 和服務」→「程式庫」**。
+
+    輸入「Gmail API」搜尋，找到後點擊進去啟用。其他 Google 提供的服務，例如 Google Sheets ，你也在此時一併申請。
+
+<img width="1099" height="803" alt="image" src="https://github.com/user-attachments/assets/e8f51f64-cc01-41f3-8f64-98f1384255b6" />
+
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/f4e4f8dd-756a-40ac-ab96-8a4d5977b172" />
+
+<img width="1553" height="1033" alt="image" src="https://github.com/user-attachments/assets/894ea18c-e2aa-4af5-8150-8332b118747a" />
+
+
+
+
+
+
+
+
+
+
 
 
