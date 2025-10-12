@@ -2,6 +2,7 @@
 
 
 D:\n8n>npm init -y
+```
 Wrote to D:\n8n\package.json:
 
 {
@@ -17,9 +18,14 @@ Wrote to D:\n8n\package.json:
   "type": "commonjs",
   "description": ""
 }
+```
 
+# 確保您已經設定了 NODE_OPTIONS 解決 SSL 錯誤（如果需要）
+set NODE_OPTIONS=--openssl-legacy-provider
+
+# 執行本地安裝 n8n
 D:\n8n>npm install n8n
-
+```
 semver  <5.7.2
 Severity: high
 semver vulnerable to Regular Expression Denial of Service - https://github.com/advisories/GHSA-c2qf-rxjj-qqgw
@@ -42,14 +48,14 @@ node_modules/utf7/node_modules/semver
 28 vulnerabilities (6 moderate, 7 high, 15 critical)	npm 審計發現了 28 個安全漏洞，其中 15 個被標記為「嚴重 (critical)」。
 To address all issues, run: npm audit fix	建議執行此指令，它會嘗試自動更新受影響的套件至修復漏洞的版本。
 Run npm audit for details.	執行此指令可以查看每個漏洞的詳細資訊、受影響的套件以及解決方案。
-
+```
 
 <img width="1099" height="1033" alt="image" src="https://github.com/user-attachments/assets/5b587c8d-599e-4240-975e-a13dce862290" />
 
 <img width="552" height="354" alt="image" src="https://github.com/user-attachments/assets/8f7f28d3-10db-4fa9-993c-5c862b81d497" />
 
 
-
+npx n8n start
 
 
 
